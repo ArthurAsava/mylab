@@ -1,0 +1,82 @@
+body {
+    background-color: #121212;
+    color: white;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.player-container {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+    width: 320px;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 1.2rem;
+    color: #00d4ff;
+}
+
+.interface-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.control-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s, background 0.2s;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.primary-btn {
+    background: #00d4ff;
+    color: #121212;
+    flex: 1;
+}
+
+.utility-btn {
+    background: #333;
+    color: white;
+    width: 100px;
+}
+
+.volume-box {
+    flex-direction: column;
+    background: #252525;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: #00d4ff;
+    cursor: pointer;
+}
+
+#time-display {
+    font-family: monospace;
+    font-size: 1.1rem;
+    color: #888;
+}
